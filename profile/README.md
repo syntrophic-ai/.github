@@ -1,42 +1,35 @@
-# syntrophic.ai
+# Syntrophic
 
-The world allows for significantly more forms of organisation than we are able
-to imagine; we are limited by an imagination that only recognises what it has
-already seen. One question drives this work: **how do we design systems that
-generate order and organisation at scale?** The referential pattern is
-**syntrophy**: each part transforms what it receives and returns something
-that leaves the whole system with greater capacity to continue.
+> **Syntropy** is the pull of a future held in responsibility; **syntrophy** is the pull of relationship that turns orphaned capacity into shared nourishment.
 
-## The work
+The world allows for vastly richer forms of human, ecological, and technological organisation than inherited push-institutions permit us to build. One question drives all Syntrophic work:
 
-**[mycelium](https://github.com/syntrophic-ai/mycelium)** — the foundation of
-a shared language for organisation patterned on syntrophy: first principles,
-the ontology that grows from them, and the law governing how any of it may be
-spoken about. A language, not a platform.
+**How do we design living systems — starting at the smallest viable nucleus and scaling to federated cities and bioregions — where human enterprise and frontier intelligence leave every place more capable of life, agency, and prosperity than before?**
 
-**[Syntrophic AI](https://syntrophic.ai)** — AI services built so that the
-revenue they earn is committed to community infrastructure rather than
-shareholder returns. It is in **closed beta**, running with a small number of
-selected community and regenerative projects.
+We call that design pattern **the Architecture of the Pull**:
 
-## Status
+- **Temporal Pull (*Syntropy*):** Responsibility turning causation around — encoding multi-capital future viability boundaries inside today's legal charters, financial instruments, built habitats, and AI objective functions.
+- **Relational Pull (*Syntrophy*):** Biomimetic cross-feeding — coupling downstream receivers to upstream producers so stranded capacity, ecological restoration, dynamic market enterprise, and permanent land stewardship pull one another across thresholds none could cross alone.
 
-*mycelium* is prose, not software. Nothing federates; no receipt between real
-organisations has ever been issued; nothing has been measured, because nothing
-has run. The repository's README states the limitations in full, and its
-`decisions/` record every ruling — including why its history is a single
-commit.
+---
 
-*Syntrophic AI* is the exception, and only just: a closed beta with selected
-projects. There is nothing to buy, no published pricing, and no claim that the
-funding model has yet moved money. What it has is users.
+## Active Constellation
 
-## A note on the words
+Operational statuses across all Syntrophic repositories derive from a single machine-readable registry in [`syntrophic/ECOSYSTEM.yaml`](https://github.com/syntrophic-ai/syntrophic/blob/main/ECOSYSTEM.yaml):
 
-*Syntrophic* means feeding-together — the microbiological relation where one
-organism's metabolic products sustain another. It is not *syntropic*, and the
-two are never interchangeable here.
+| Repository / Surface | Engineering Status | Irreducible Commitment |
+|---|---|---|
+| **[`syntrophic`](https://github.com/syntrophic-ai/syntrophic)** | `Specified` | **Central Foundational Literature:** The super-simple constitutional root (`≤ 7,500` core words), shared conceptual grammar (`SYN-001`..`SYN-028`), five cross-domain intersection seams, dual-axis reality-alignment law, and biomimetic AI constitution. |
+| **[Syntrophic AI](https://syntrophic.ai)** | `In Trial` *(Closed Beta)* | **Biomimetic System-Dynamics AI & Knowledge Interface:** Privacy-respecting AI services trained and oriented around living pull-dynamics, open scientific memory, and public educational literature — running in closed beta with selected community and regenerative projects. |
+| **[`mycelium`](https://github.com/syntrophic-ai/mycelium)** | `Specified` | **Inter-Organisational Continuation Protocol:** Transport-agnostic topology grammar, non-obligational peer boundaries, and verifier-relative continuation proofs (`continues` receipt chains without central gatekeepers). |
+| **Domain Pillars** *(Chartered in [`profiles/`](https://github.com/syntrophic-ai/syntrophic/tree/main/profiles))* | `Specified` | Independent repositories evolving at their own natural pace across minimal conceptual seams: **`syntrophic-development`** (regenerative settlement corridors & modular coordination software), **`syntrophic-legal`** (stewardship trusts, *fideicomisos*, & scale-matched charters), **`syntrophic-finance`** (Stewardship Root + Fractional Market Canopy stacks, compliant fractional ecosystem co-ownership, & mutual credit), and **`Syntrophic-Futures`** (primary-source verified literary & historical manuscript). |
 
-*Mycelium* is a bounded topology analogy. It carries nothing about intention
-or co-operation, and no property of fungal networks is offered as an argument
-for anything.
+---
+
+## Epistemic & Engineering Discipline
+
+Optimism earns trust through precision:
+
+- **Dual-Axis Honesty:** Every Syntrophic repository separates **evidential support** (`established`, `contested`, `inference`, `analogy`, `proposal`) from **operational reality** (`observed-operation` / `Live`, `in-trial`, `exercised-method`, `specified`, `archival`). Design specifications are never stated as operating infrastructure ahead of deployment.
+- **Self-Correcting Living System:** When field pilots, markets, courts, ecosystems, or software tests contradict a thesis, structured **Algedonic Reality Signals** (`living/reality-signals/`) propagate upward to revise the literature openly — recording overturned claims permanently rather than defending dogma.
+- **Precision in Language:** **`Syntrophic`** (*nourishing together*, from microbial syntrophy) is the canonical adjective of this ecosystem and is never conflated with *syntropic*. *Mycelium* names a bounded peer-to-peer topology analogy, never an assertion of automatic natural harmony, and unmeasured value multipliers are permanently prohibited.
