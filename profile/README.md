@@ -12,8 +12,8 @@ We call that design pattern **the Architecture of the Pull**:
 - **Relational Pull (*Syntrophy*):** Biomimetic cross-feeding — coupling downstream receivers to upstream producers so stranded capacity, ecological restoration, dynamic market enterprise, and permanent land stewardship pull one another across thresholds none could cross alone.
 
 > **Read the Founding Literature:**
-> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/syntrophic-nucleus-whitepaper.md)**
-> - **[Founding Open-Source Release & Pioneer Pilot Invitation (Press Release)](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/founding-press-release.md)**
+> - **[The Architecture of the Pull — Syntrophic Nucleus Whitepaper (v1.0)](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/syntrophic-nucleus-whitepaper.md)** · *(Web Edition: [`syntrophic.ai/whitepaper`](https://syntrophic.ai/whitepaper))*
+> - **[Founding Open-Source Release & Pioneer Pilot Invitation (Press Release)](https://github.com/syntrophic-ai/syntrophic/blob/main/papers/founding-press-release.md)** · *(Web Dispatch: [`syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus`](https://syntrophic.ai/library/blog/open-sourcing-the-syntrophic-nucleus))*
 
 ---
 
